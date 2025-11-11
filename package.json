@@ -1,0 +1,23 @@
+{
+  "name": "project1",
+  "version": "1.0.0",
+  "description": "This is a QA testing project.",
+  "main": "cypress.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/STkritan/QATest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/STkritan/QATest/issues"
+  },
+  "homepage": "https://github.com/STkritan/QATest#readme",
+  "devDependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
